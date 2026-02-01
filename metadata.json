@@ -1,0 +1,8 @@
+
+{
+  "name": "Divine Ghanti",
+  "description": "A serene, interactive temple bell app with realistic swinging physics, synthesized 'ting-ting' sounds, and a spiritual ambient atmosphere.",
+  "requestFramePermissions": [
+    "vibrate"
+  ]
+}
